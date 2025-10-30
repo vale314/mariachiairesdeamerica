@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+  <head>
+    <!-- Meta básicos -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Mariachi Aires De America | Guadalajara, Zapopan, Tlaquepaque</title>
+    <meta
+      name="description"
+      content="Mariachi Aires De America: serenatas y mariachis en Guadalajara, Zapopan y Tlaquepaque."
+    />
+    <meta
+      name="keywords"
+      content="mariachi, serenatas, Guadalajara, Zapopan, Tlaquepaque, música mexicana"
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&family=Merriweather:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --font-sans: "Poppins", ui-sans-serif, system-ui, -apple-system,
+          Segoe UI, Roboto, Arial, "Noto Sans", "Helvetica Neue",
+          "Apple Color Emoji", "Segoe UI Emoji";
+        --font-serif: "Merriweather", ui-serif, Georgia, Cambria,
+          "Times New Roman", Times, serif;
+      }
+      html,
+      body {
+        font-family: var(--font-sans);
+      }
+      .font-serif {
+        font-family: var(--font-serif);
+      }
+    </style>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: "#d4af37", // dorado
+              dark: "#0b0b0f",
+              gold: "#fad524",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+
+  <body class="min-h-screen bg-dark text-gray-900">
+    <!-- 🔹 NAV / MENÚ con cambio de color al hacer scroll -->
+    <header
+      id="main-header"
+      class="fixed top-0 left-0 right-0 z-50 text-white transition-colors duration-300"
+    >
+      <div
+        class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between"
+      >
+        <!-- Logo -->
+        <a href="index.html" class="flex items-center gap-2">
+          <img
+            src="/public/img/logoBLANCO.png"
+            alt="Logo"
+            class="h-12 w-auto object-contain"
+          />
+        </a>
+
+        <!-- Enlaces escritorio -->
+        <nav class="hidden md:flex items-center gap-8 text-sm">
+          <a href="index.html" class="hover:opacity-80">Inicio</a>
+          <a href="index.html#nosotros" class="hover:opacity-80"
+            >Quiénes somos</a
+          >
+          <a href="fotos.html" class="hover:opacity-80">Galería</a>
+          <a href="videos.html" class="hover:opacity-80">Videos</a>
+          <a href="index.html#contacto" class="hover:opacity-80">Contacto</a>
+        </nav>
+
+        <!-- Hamburguesa móvil -->
+        <button
+          id="nav-toggle"
+          class="md:hidden p-2"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="h-7 w-7"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Menú móvil (pantalla completa) -->
+      <div
+        id="mobile-nav"
+        class="fixed inset-0 z-[9999] bg-white text-white hidden"
+      >
+        <div
+          class="relative h-16 flex items-center justify-end px-4 border-b border-gray-200"
+        >
+          <button
+            id="close-nav"
+            class="text-gray-400 hover:text-gray-600 transition"
+            aria-label="Cerrar menú"
+          >
+            <!-- X -->
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-8 w-8"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M6 18L18 6M6 6l12 12"
+              />
+            </svg>
+          </button>
+        </div>
+
+        <nav class="max-w-6xl mx-auto px-6">
+          <ul class="divide-y divide-gray-200">
+            <li>
+              <a
+                href="index.html"
+                class="block py-5 text-2xl font-semibold hover:text-gray-600"
+                >Inicio</a
+              >
+            </li>
+            <li>
+              <a
+                href="index.html#nosotros"
+                class="block py-5 text-2xl font-semibold hover:text-gray-600"
+                >Quiénes somos</a
+              >
+            </li>
+            <li>
+              <a
+                href="fotos.html"
+                class="block py-5 text-2xl font-semibold hover:text-gray-600"
+                >Galería</a
+              >
+            </li>
+            <li>
+              <a
+                href="videos.html"
+                class="block py-5 text-2xl font-semibold hover:text-gray-600"
+                >Videos</a
+              >
+            </li>
+            <li>
+              <a
+                href="index.html#contacto"
+                class="block py-5 text-2xl font-semibold hover:text-gray-600"
+                >Contacto</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- 🔹 HERO -->
+    <section
+      id="inicio"
+      class="relative h-[90vh] flex items-center justify-center text-center overflow-hidden"
+    >
+      <!-- 🔹 Video de fondo -->
+      <video
+        class="absolute inset-0 w-full h-full object-cover opacity-40"
+        autoplay
+        muted
+        loop
+        playsinline
+      >
+        <source
+          src="./public/videos/MariachiNueva Generación01.mp4"
+          type="video/mp4"
+        />
+        Tu navegador no soporta videos HTML5.
+      </video>
+
+      <!-- 🔹 Contenido -->
+      <div
+        class="relative z-10 text-white max-w-2xl px-4 flex flex-col items-center justify-center"
+      >
+        <img
+          src="./public/img/LogoBlanco.png"
+          alt="Logo Mariachi"
+          class="w-40 md:w-40 mb-6 object-contain"
+        />
+
+        <!-- <h2 class="text-4xl md:text-6xl font-bold">
+          ¡Que suene Jalisco en tu evento!
+        </h2> -->
+        <!-- <p class="mt-4 text-white/90">
+          Serenatas, bodas y eventos con el auténtico mariachi de Guadalajara.
+        </p> -->
+        <a
+          href="https://wa.me/523316993823?text=Hola%20quiero%20cotizar%20mi%20evento"
+          target="_blank"
+          class="mt-6 inline-block bg-gold text-dark font-semibold px-6 py-3 rounded-xl hover:opacity-90 transition"
+        >
+          Cotizar por WhatsApp
+        </a>
+        <a
+          href="https://wa.me/523316993823?text=Hola%20quiero%20cotizar%20mi%20evento"
+          target="_blank"
+          class="mt-6 inline-block bg-gold text-dark font-semibold px-6 py-3 rounded-xl hover:opacity-90 transition"
+        >
+          33 1855 6799
+        </a>
+      </div>
+    </section>
+  </body>
+</html>
