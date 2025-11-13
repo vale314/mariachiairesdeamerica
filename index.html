@@ -15,6 +15,54 @@
       content="mariachi, serenatas, Guadalajara, Zapopan, Tlaquepaque, música mexicana"
     />
 
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=AW-17721871508"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "AW-17721871508");
+    </script>
+
+    <!-- 🔹 Conversion: WhatsApp / Teléfono (etiqueta eqsPCM...) -->
+    <script>
+      function gtag_report_conversion_main(url) {
+        var callback = function () {
+          if (typeof url !== "undefined") {
+            window.location = url;
+          }
+        };
+        gtag("event", "conversion", {
+          send_to: "AW-17721871508/eqsPCMqL8r4bEJSZuYJC",
+          value: 1.0,
+          currency: "MXN",
+          event_callback: callback,
+        });
+        return false;
+      }
+    </script>
+
+    <!-- 🔹 Conversion: Contacto adicional (etiqueta znIECPe...) -->
+    <script>
+      function gtag_report_conversion_contact(url) {
+        var callback = function () {
+          if (typeof url !== "undefined") {
+            window.location = url;
+          }
+        };
+        gtag("event", "conversion", {
+          send_to: "AW-17721871508/znIECPeFib8bEJSZuYJC",
+          event_callback: callback,
+        });
+        return false;
+      }
+    </script>
+
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -46,7 +94,7 @@
         theme: {
           extend: {
             colors: {
-              brand: "#d4af37", // dorado
+              brand: "#d4af37",
               dark: "#0b0b0f",
               gold: "#fad524",
               red: "#940201",
@@ -222,12 +270,14 @@
         <a
           href="https://wa.me/523318556799?text=Hola%20quiero%20cotizar%20mi%20evento"
           target="_blank"
+          onclick="return gtag_report_conversion_contact(this.href)"
           class="mt-6 inline-block bg-white text-red font-semibold px-6 py-3 rounded-xl hover:opacity-90 transition"
         >
           Cotizar por WhatsApp
         </a>
         <a
-          href="https://wa.me/523318556799?text=Hola%20quiero%20cotizar%20mi%20evento"
+          href="tel:3318556799"
+          onclick="return gtag_report_conversion_contact(this.href)"
           target="_blank"
           class="mt-6 inline-block bg-red text-white font-semibold px-6 py-3 rounded-xl hover:opacity-90 transition"
         >
@@ -362,6 +412,8 @@
           <div class="mt-6 flex flex-col sm:flex-row gap-4">
             <a
               href="https://wa.me/523318556799?text=Hola%20quiero%20cotizar%20mi%20evento"
+              target="_blank"
+              onclick="return gtag_report_conversion_contact(this.href)"
               class="inline-flex items-center justify-center gap-3 rounded-lg bg-red text-white px-5 py-3 text-sm md:text-base font-semibold shadow-lg"
             >
               Coitza tu evento
@@ -414,7 +466,7 @@
             >
               <img
                 src="/public/img/475852343_589996543856673_6931787622199442035_n.jpg"
-                alt="Mariachi Esto Es Jalisco tocando"
+                alt="Mariachi Aries De America"
                 class="w-full h-auto object-cover hover:scale-[1.03] transition-transform duration-700 ease-out"
               />
             </div>
@@ -563,6 +615,7 @@
               >
                 <a
                   href="https://wa.me/523318556799?text=Hola%20quiero%20cotizar%20mi%20evento"
+                  onclick="return gtag_report_conversion_contact(this.href)"
                   target="_blank"
                 >
                   Seleccionar plan
@@ -640,6 +693,7 @@
               >
                 <a
                   href="https://wa.me/523318556799?text=Hola%20quiero%20cotizar%20mi%20evento"
+                  onclick="return gtag_report_conversion_contact(this.href)"
                   target="_blank"
                 >
                   Seleccionar plan
@@ -695,6 +749,7 @@
               >
                 <a
                   href="https://wa.me/523318556799?text=Hola%20quiero%20cotizar%20mi%20evento"
+                  onclick="return gtag_report_conversion_contact(this.href)"
                   target="_blank"
                 >
                   Seleccionar plan
@@ -749,6 +804,7 @@
               >
                 <a
                   href="https://wa.me/523318556799?text=Hola%20quiero%20cotizar%20mi%20evento"
+                  onclick="return gtag_report_conversion_contact(this.href)"
                   target="_blank"
                 >
                   Seleccionar plan
@@ -822,6 +878,7 @@
         <!-- WhatsApp -->
         <a
           href="https://wa.me/523318556799?text=Hola%20quiero%20cotizar%20un%20evento"
+          onclick="return gtag_report_conversion_contact(this.href)"
           target="_blank"
           class="transition transform hover:scale-110"
         >
@@ -897,6 +954,7 @@
           <!-- CARD -->
           <a
             href="tel:+523318556799"
+            onclick="return gtag_report_conversion_contact(this.href)"
             class="relative rounded-3xl bg-white/90 border border-zinc-800 p-8 pt-16 shadow-lg transition hover:-translate-y-1 hover:shadow-2xl overflow-visible h-full flex flex-col"
           >
             <!-- Icono: ya no se corta -->
@@ -936,6 +994,7 @@
           <!-- CARD WhatsApp -->
           <a
             href="https://wa.me/523318556799?text=Hola%20quiero%20cotizar%20un%20evento"
+            onclick="return gtag_report_conversion_contact(this.href)"
             target="_blank"
             rel="noopener"
             class="relative rounded-3xl bg-zinc-900/70 border border-zinc-800 p-8 pt-16 shadow-lg transition hover:-translate-y-1 hover:shadow-2xl overflow-visible h-full flex flex-col"
@@ -1074,6 +1133,7 @@
     <!-- BOTÓN FLOTANTE WHATSAPP -->
     <a
       href="https://wa.me/523318556799?text=Hola%20quiero%20cotizar%20un%20evento"
+      onclick="return gtag_report_conversion_contact(this.href)"
       target="_blank"
       rel="noopener noreferrer"
       class="fixed bottom-6 right-6 z-50 flex items-center gap-2 bg-[#25D366] text-white font-semibold px-4 py-2 rounded-full shadow-lg hover:scale-105 transition-transform duration-300"
@@ -1096,7 +1156,7 @@
     >
       © 2025 Mariachi Aries De América
     </div>
-    <!-- 🔹 JS básico (ejemplo de menú móvil) -->
+
     <script>
       const header = document.getElementById("main-header");
       const navToggle = document.getElementById("nav-toggle");

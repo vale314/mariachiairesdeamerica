@@ -5,6 +5,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Fotos | Mariachi Aries De América</title>
+
     <meta
       name="description"
       content="Galería de fotos del Mariachi Aries de América. Momentos de presentaciones, serenatas y eventos."
@@ -14,6 +15,37 @@
       content="mariachi, fotos mariachi, galería, guadalajara, jalisco, música mexicana"
     />
     <meta name="author" content="Mariachi Aries de América" />
+
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=AW-17721871508"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "AW-17721871508");
+    </script>
+    <script>
+      function gtag_report_conversion(url) {
+        var callback = function () {
+          if (typeof url !== "undefined") {
+            window.location = url;
+          }
+        };
+        gtag("event", "conversion", {
+          send_to: "AW-17721871508/eqsPCMqL8r4bEJSZuYJC",
+          value: 1.0,
+          currency: "MXN",
+          event_callback: callback,
+        });
+        return false;
+      }
+    </script>
 
     <!-- 🔹 Open Graph -->
     <meta property="og:title" content="Fotos — Mariachi Aries de América" />
@@ -456,6 +488,7 @@
     <!-- BOTÓN FLOTANTE WHATSAPP -->
     <a
       href="https://wa.me/523318556799?text=Hola%20quiero%20cotizar%20un%20evento"
+      onclick="return gtag_report_conversion(this.href)"
       target="_blank"
       rel="noopener noreferrer"
       class="fixed bottom-6 right-6 z-50 flex items-center gap-2 bg-[#25D366] text-white font-semibold px-4 py-2 rounded-full shadow-lg hover:scale-105 transition-transform duration-300"
@@ -478,6 +511,24 @@
     >
       © 2025 Mariachi Aries De América
     </div>
+    <!-- Event snippet for Llamar con un clic conversion page
+In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
+    <script>
+      function gtag_report_conversion(url) {
+        var callback = function () {
+          if (typeof url != "undefined") {
+            window.location = url;
+          }
+        };
+        gtag("event", "conversion", {
+          send_to: "AW-17721871508/eqsPCMqL8r4bEJSZuYJC",
+          value: 1.0,
+          currency: "MXN",
+          event_callback: callback,
+        });
+        return false;
+      }
+    </script>
 
     <script>
       const header = document.getElementById("main-header");
